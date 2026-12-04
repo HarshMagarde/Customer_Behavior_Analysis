@@ -179,4 +179,4 @@ Data cleaning · Feature engineering · SQL (CTEs, window functions, subqueries)
 ## Author
 
 **Harsh Magarde**
-[LinkedIn](https://www.linkedin.com/in/harsh-magarde-4680902a6/) · your.harshmagarde123@gmail.com
+[LinkedIn](https://www.linkedin.com/in/harsh-magarde-4680902a6/) · .harshmagarde123@gmail.com
