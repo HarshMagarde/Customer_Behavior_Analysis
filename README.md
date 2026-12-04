@@ -119,8 +119,8 @@ Key findings from the data:
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone https://github.com/HarshMagarde/Customer_Behavior_Analysis.git
+   cd Customer_Behavior_Analysis
    ```
 
 2. **Install Python libraries**
@@ -166,6 +166,7 @@ Data cleaning · Feature engineering · SQL (CTEs, window functions, subqueries)
 ---
 
 ## Author
+
 
 **Harsh Magarde**
 [LinkedIn](https://www.linkedin.com/in/harsh-magarde-4680902a6/) · your.harshmagarde123@gmail.com
