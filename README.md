@@ -86,11 +86,15 @@ Ten business questions answered in [`Sql_queries.sql`](Sql_queries.sql):
 
 ## Dashboard
 
-> Add a screenshot of your dashboard here.
+**[View the dashboard (PDF)](Customer_behavior_dashboard.pdf)** · Power BI file: [`Customer_behavior_dashboard.pbix`](Customer_behavior_dashboard.pbix)
 
-![Dashboard Preview](images/dashboard.png)
+The interactive dashboard includes:
 
-The Power BI file is included: `Customer_behavior_dashboard.pbix`.
+- **KPI cards:** 3.9K customers, $59.76 average purchase amount, 3.75 average review rating
+- **Revenue and sales by category:** Clothing, Accessories, Footwear, Outerwear
+- **Subscription split:** 73% non-subscribers vs 27% subscribers
+- **Revenue and sales by age group:** Young Adult, Middle-aged, Adult, Senior
+- **Slicers:** Subscription Status, Gender, Category, Shipping Type
 
 ---
 
@@ -98,12 +102,17 @@ The Power BI file is included: `Customer_behavior_dashboard.pbix`.
 
 Key findings from the data:
 
-- **Revenue by gender:** male customers generated about **$157.9K** vs **$75.2K** for female customers (roughly 68% of total revenue).
-- **Subscribers:** average spend is nearly identical for subscribers (~$59.49) and non-subscribers (~$59.87), so subscription alone does not drive higher spend per purchase.
-- **Age groups:** revenue is fairly balanced across the four age groups, with Young Adults slightly ahead.
+- **Category:** Clothing is the top category with about **$104K** in revenue (1,737 sales), followed by Accessories (~$74K), Footwear (~$36K) and Outerwear (~$18.5K).
+- **Gender:** male customers generated about **$157.9K** vs **$75.2K** for female customers (roughly 68% of total revenue).
+- **Subscribers:** only 27% of customers subscribe, and their average spend (~$59.49) is nearly the same as non-subscribers (~$59.87), so subscription alone does not drive higher spend per purchase.
+- **Age groups:** revenue and sales are fairly balanced across age groups, with Young Adults slightly ahead.
 - **Shipping:** average spend per order is similar across shipping types, ranging from about $58 to $61.
 
-> Add or update your own insights and recommendations from the dashboard (e.g. top products, discount-dependent items, loyalty segments).
+**Recommendations**
+
+- Grow the subscriber base (73% are not subscribed) with perks that encourage higher spend, since subscribing alone has not increased order value.
+- Focus marketing on Clothing and Accessories, which drive most revenue, and review how to lift Outerwear and Footwear.
+- Look for ways to engage female customers, who contribute a much smaller share of revenue.
 
 ---
 
@@ -153,7 +162,8 @@ Key findings from the data:
 ├── Customer_Behavior_pandas.ipynb      # EDA, cleaning, load to PostgreSQL
 ├── Sql_queries.sql                     # 10 business questions in SQL
 ├── Customer_behavior_dashboard.pbix    # Power BI dashboard
-├── images/                             # Dashboard screenshots
+├── Customer_behavior_dashboard.pdf     # Dashboard export (PDF)
+├── LICENSE
 └── README.md
 ```
 
@@ -165,8 +175,8 @@ Data cleaning · Feature engineering · SQL (CTEs, window functions, subqueries)
 
 ---
 
-## Author
 
+## Author
 
 **Harsh Magarde**
 [LinkedIn](https://www.linkedin.com/in/harsh-magarde-4680902a6/) · your.harshmagarde123@gmail.com
